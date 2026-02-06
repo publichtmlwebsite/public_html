@@ -1,0 +1,52 @@
+Time: 2026-01-22 08:37:15
+POST Data: Array
+(
+    [name] => charlie kirk
+    [email] => brendanchin12345@gmail.com
+    [phone] => 01234567890
+    [position] => Sales person (WFH / Hybrid / WFO)
+)
+
+FILES Data: Array
+(
+    [cv] => Array
+        (
+            [name] => Assignment 2.pdf
+            [full_path] => Assignment 2.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php386F.tmp
+            [error] => 0
+            [size] => 4619300
+        )
+
+)
+
+Target Path: uploads/cv_6971d3abe54a2.pdf
+DB Insert Result: Success
+Process Completed Successfully
+Time: 2026-01-26 08:24:16
+POST Data: Array
+(
+    [name] => hi
+    [email] => hi@gmail.com
+    [phone] => gg
+    [position] => Intern - Business analytics
+)
+
+FILES Data: Array
+(
+    [cv] => Array
+        (
+            [name] => diploma academic transcript.pdf
+            [full_path] => diploma academic transcript.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpCF18.tmp
+            [error] => 0
+            [size] => 926636
+        )
+
+)
+
+Target Path: uploads/cv_697716a079a28.pdf
+DB Insert Result: Success
+Process Completed Successfully

@@ -1,0 +1,2385 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="overflow-hidden">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- HTML Meta Tags -->
+  <title>Wish Group: Your Professional One-Stop High-End Financial Solution</title>
+  <meta name="description"
+    content="Expert banking, financial planning, legal advisory, and high-impact investment strategies tailored for your long-term wealth and success.">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gzy770542.github.io/GG/">
+  <meta property="og:title" content="Wish Group: Your Professional One-Stop High-End Financial Solution">
+  <meta property="og:description"
+    content="Expert banking, financial planning, legal advisory, and high-impact investment strategies tailored for your long-term wealth and success.">
+  <meta property="og:image" content="https://gzy770542.github.io/GG/images/Preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Wish Group">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://gzy770542.github.io/GG/">
+  <meta name="twitter:title" content="Wish Group: Your Professional One-Stop High-End Financial Solution">
+  <meta name="twitter:description"
+    content="Expert banking, financial planning, legal advisory, and high-impact investment strategies tailored for your long-term wealth and success.">
+  <meta name="twitter:image" content="https://gzy770542.github.io/GG/images/Preview.png">
+  <meta name="twitter:image:width" content="1200">
+  <meta name="twitter:image:height" content="630">
+
+  <!-- Theme & Mobile -->
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- ✅ Resources -->
+  <link rel="icon" type="image/png" href="images/logo.webp" />
+  <meta name="keywords" content="Wish Group, banking solutions, financial planning" />
+  <meta name="author" content="Wish Group" />
+  <meta http-equiv="Content-Language" content="en" />
+
+  <!-- ✅ Styles and Fonts -->
+
+  <link rel="stylesheet" href="main.css" />
+
+  <!-- ✅ Auto-Scale Script for Desktop Consistency -->
+  <script>
+    (function () {
+      // Run immediately on the HTML element (available in head) to prevent CLS
+      if (window.innerWidth > 768) {
+        var baseWidth = 1440;
+        var zoomLevel = window.innerWidth / baseWidth;
+
+        // Cap visual zoom at 1 (don't zoom in, only out)
+        if (zoomLevel < 1) {
+          // Use documentElement (html tag) which exists in head
+          document.documentElement.style.zoom = zoomLevel;
+        }
+      }
+    })();
+
+    // Update on resize
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 768) {
+        var baseWidth = 1440;
+        var zoomLevel = window.innerWidth / baseWidth;
+        if (zoomLevel < 1) {
+          document.documentElement.style.zoom = zoomLevel;
+        } else {
+          document.documentElement.style.zoom = 1;
+        }
+        window.scrollTo(0, 0); // Force scroll to top/center
+      } else {
+        document.documentElement.style.zoom = 1;
+      }
+    });
+  </script>
+
+  <!-- Additional styles for JavaScript functionality -->
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Carousel Animation */
+    .carousel {
+      --items: 8;
+      --carousel-duration: 40s;
+      --carousel-width: 100%;
+      --carousel-item-width: 280px;
+      --carousel-item-height: 200px;
+      --carousel-item-gap: 2rem;
+
+      position: relative;
+      width: var(--carousel-width);
+      height: var(--carousel-item-height);
+      overflow: hidden;
+      /* mask-image: linear-gradient(to right, transparent, black 10% 90%, transparent); */
+    }
+
+    @media (width > 600px) {
+      .carousel {
+        --carousel-duration: 30s;
+      }
+    }
+
+    .carousel:hover .carousel-item {
+      animation-play-state: paused;
+    }
+
+    .carousel-item {
+      position: absolute;
+      top: 0;
+      left: calc(100% + var(--carousel-item-gap));
+      width: var(--carousel-item-width);
+      height: var(--carousel-item-height);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      transition: transform 0.3s;
+
+      /* animation optimization */
+      will-change: transform;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+      perspective: 1000px;
+      animation-name: marquee;
+      animation-duration: var(--carousel-duration);
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-delay: calc(var(--carousel-duration) / var(--items) * 1 * var(--i) * -1);
+    }
+
+    .carousel-item:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Active Menu Item State */
+    .nav-link.active {
+      background-color: #E0F2FE !important;
+      /* Light blue background */
+      color: #0073e6 !important;
+      /* Blue text */
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .nav-link:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    /* Hamburger Animation & Mobile Menu */
+    .hamburger.active span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+    }
+
+    @media (max-width: 767px) {
+      nav {
+        position: fixed !important;
+        top: 70px !important;
+        /* Header height offset */
+        left: 0 !important;
+        width: 100vw !important;
+        height: calc(100vh - 70px) !important;
+        height: calc(100dvh - 70px) !important;
+        background-color: white;
+        z-index: 40 !important;
+        overflow-y: auto;
+
+        /* Transition Logic */
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+
+        /* Layout */
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start !important;
+        align-items: center;
+        padding-top: 30px !important;
+        /* Reduced from 100px since we offset top */
+        padding-left: 0 !important;
+      }
+
+      nav.show {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+    }
+
+    /* Hide Floating Menu when Mobile Menu is open */
+    body.no-scroll #floatingWrapper {
+      display: none !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    .carousel-item:nth-child(1) {
+      --i: 0;
+    }
+
+    .carousel-item:nth-child(2) {
+      --i: 1;
+    }
+
+    .carousel-item:nth-child(3) {
+      --i: 2;
+    }
+
+    .carousel-item:nth-child(4) {
+      --i: 3;
+    }
+
+    .carousel-item:nth-child(5) {
+      --i: 4;
+    }
+
+    .carousel-item:nth-child(6) {
+      --i: 5;
+    }
+
+    .carousel-item:nth-child(7) {
+      --i: 6;
+    }
+
+    .carousel-item:nth-child(8) {
+      --i: 7;
+    }
+
+    @keyframes marquee {
+      100% {
+        transform: translateX(calc((var(--items) * (var(--carousel-item-width) + var(--carousel-item-gap))) * -1));
+      }
+    }
+
+    @media (min-width: 768px) {
+      /* Reverted forced widths */
+    }
+
+    /* --- New Service Card Design --- */
+    .service-card-new {
+      position: relative;
+      width: 100%;
+      /* height: 320px; Removed for aspect-ratio */
+      aspect-ratio: 4/3;
+      /* Rectangle 4:3 Landscape */
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s ease;
+      background: white;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .service-card-new {
+        /* height: 200px; Removed for aspect-ratio */
+        border-radius: 16px;
+        /* Slightly smaller radius for mobile */
+      }
+    }
+
+    .service-card-new:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Image Container */
+    .service-img-wrapper {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transition: all 0.4s ease;
+    }
+
+    .service-card-new:hover .service-img-wrapper {
+      filter: blur(3px) brightness(0.7);
+      transform: scale(1.05);
+    }
+
+    .service-img-new {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* "Hover to view description" Badge */
+    @keyframes pulse-badge {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.08);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    /* "Hover to view description" Badge - Glass Design */
+    /* "Hover to view description" Badge - Glass Design */
+    .hover-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(30, 41, 59, 0.4);
+      color: white;
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border-radius: 50%;
+      font-size: 1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      animation: pulse-badge 2s infinite ease-in-out;
+      font-family: 'Times New Roman', serif;
+
+      cursor: help;
+    }
+
+    @media (max-width: 767px) {
+      .hover-badge {
+        width: 26px;
+        /* Smaller for mobile */
+        height: 26px;
+        font-size: 0.8rem;
+        top: 8px;
+        /* Tighter position */
+        right: 8px;
+      }
+    }
+
+    /* --- "Life at Wish Group" Event Tabs Customization --- */
+    .event-tab {
+      position: relative;
+    }
+
+    /* Active State Colors - Gradient & Shadow */
+    .event-tab.active[data-category="charity"] {
+      background: linear-gradient(135deg, #F472B6 0%, #EC4899 100%) !important;
+      /* Pink Gradient */
+      color: white !important;
+      border: none !important;
+      box-shadow: 0 10px 20px -5px rgba(236, 72, 153, 0.4);
+    }
+
+    .event-tab.active[data-category="celebration"] {
+      background: linear-gradient(135deg, #FB923C 0%, #EA580C 100%) !important;
+      /* Orange Gradient */
+      color: white !important;
+      border: none !important;
+      box-shadow: 0 10px 20px -5px rgba(234, 88, 12, 0.4);
+    }
+
+    .event-tab.active[data-category="team"] {
+      background: linear-gradient(135deg, #60A5FA 0%, #2563EB 100%) !important;
+      /* Blue Gradient */
+      color: white !important;
+      border: none !important;
+      box-shadow: 0 10px 20px -5px rgba(37, 99, 235, 0.4);
+    }
+
+    .event-tab.active[data-category="training"] {
+      background: linear-gradient(135deg, #FBBF24 0%, #D97706 100%) !important;
+      /* Amber Gradient */
+      color: white !important;
+      border: none !important;
+      box-shadow: 0 10px 20px -5px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Emoji Pop-up Animation */
+    .event-tab.active::after {
+      position: absolute;
+      right: -10px;
+      top: -10px;
+      /* Adjusted from -15px */
+      transform: scale(0) rotate(15deg);
+      font-size: 1.8rem;
+      /* Reduced from 2.5rem */
+      /* Larger like the reference */
+      animation: popEmoji 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      pointer-events: none;
+      z-index: 10;
+      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+    }
+
+    .event-tab.active[data-category="charity"]::after {
+      content: "💝";
+    }
+
+    .event-tab.active[data-category="celebration"]::after {
+      content: "🎉";
+    }
+
+    .event-tab.active[data-category="team"]::after {
+      content: "🤝";
+    }
+
+    .event-tab.active[data-category="training"]::after {
+      content: "💡";
+    }
+
+    @keyframes popEmoji {
+      0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1) rotate(15deg);
+        opacity: 1;
+      }
+    }
+
+    /* Default Bottom Label (Curved) */
+    /* Default Bottom Label (Curved) */
+    .service-label-default {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 30%;
+      /* Lowered height as requested */
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      /* clip-path removed for straight edge */
+      transition: transform 0.4s ease;
+    }
+
+    .service-card-new:hover .service-label-default {
+      transform: translateY(100%);
+    }
+
+    .service-title-default {
+      color: #1A2B4C;
+      font-weight: 800;
+      font-size: 18px;
+      /* Increased for desktop */
+      text-transform: uppercase;
+      margin: 0;
+      /* Removed margin-top for centering */
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 767px) {
+      .service-title-default {
+        font-size: 13px;
+        /* Smaller for mobile "neatness" */
+      }
+    }
+
+    /* Hover Details Card (Popup) */
+    .service-details-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -40%) scale(0.95);
+      width: 85%;
+      background: white;
+      padding: 24px;
+      border-radius: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      z-index: 30;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .hover-badge:hover~.service-details-card {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .service-details-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: left;
+    }
+
+    .service-details-list li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 8px;
+      color: #555;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    .service-details-list li::before {
+      content: '•';
+      color: #1A2B4C;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    @media (max-width: 767px) {
+      .service-details-card {
+        padding: 12px 14px;
+        /* Increased padding slightly for safety */
+        width: 95%;
+        max-height: 95%;
+        border-radius: 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .service-details-card h3 {
+        font-size: 13px !important;
+        margin-bottom: 4px !important;
+        /* Balanced title margin */
+        line-height: 0.9 !important;
+      }
+
+      /* Center the list block while keeping items left-aligned */
+      .service-details-list {
+        display: inline-block;
+        text-align: left;
+        width: 100%;
+        /* Ensure it takes width but aligns content internally if needed, or inline-block handles it? 
+                      Actually inline-block needs width:auto to shrink wrap. 
+                      Let's use width: fit-content or auto with centering logic from parent */
+        width: auto;
+        margin: 0 auto;
+      }
+
+      .service-details-list li {
+        font-size: 11px;
+        margin-bottom: 2px;
+        /* Tighter list spacing */
+        line-height: 1.2;
+        padding-left: 14px;
+      }
+
+      .service-details-list li::before {
+        font-size: 10px;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      #wishStoriesStack {
+        max-width: 260px !important;
+        aspect-ratio: 3/4 !important;
+        /* Balanced 3:4 ratio */
+        margin-bottom: 30px;
+      }
+
+      .wish-card {
+        border-radius: 28px !important;
+      }
+
+      .wish-card h3 {
+        font-size: 1rem !important;
+        margin-bottom: 4px !important;
+      }
+
+      .wish-card p {
+        font-size: 9px !important;
+        line-height: 1.3 !important;
+        margin-bottom: 2px !important;
+      }
+
+      .wish-card .p-6 {
+        padding: 1rem 0.8rem !important;
+      }
+
+      .wish-card .wish-progress-bar-container {
+        margin-bottom: 6px !important;
+      }
+
+      .wish-card button {
+        padding: 0.5rem !important;
+        /* Very thin to fit */
+        font-size: 11px !important;
+        margin-bottom: 2px !important;
+      }
+
+      /* Fix fan-style overflow - tight spread */
+      .wish-card.pos-left {
+        transform: translate3d(-15px, -10px, -50px) rotate(-5deg) scale(0.9) !important;
+      }
+
+      .wish-card.pos-right {
+        transform: translate3d(15px, -10px, -50px) rotate(5deg) scale(0.9) !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #wishStoriesStack {
+        max-width: 240px !important;
+        aspect-ratio: 3/5.2 !important;
+        /* Made significantly taller to fit "Know More" */
+      }
+
+      /* Mobile Only Split: 45% Image / 55% Content */
+      .wish-card-img {
+        height: 45% !important;
+      }
+
+      .wish-card-content {
+        height: 55% !important;
+        padding-top: 0.8rem !important;
+        padding-bottom: 1rem !important;
+      }
+
+      .wish-card-content h3 {
+        font-size: 0.95rem !important;
+        margin-bottom: 3px !important;
+      }
+
+      .wish-card-content p {
+        font-size: 9px !important;
+        line-height: 1.25 !important;
+        margin-bottom: 0px !important;
+      }
+
+      /* Thinner Progress Bar */
+      .wish-card .wish-progress-bar-container {
+        height: 3px !important;
+        margin-bottom: 8px !important;
+        margin-top: auto !important;
+        /* Push towards bottom content */
+      }
+
+      /* Smaller Button */
+      .wish-card-know-more-btn {
+        padding: 0.45rem 1rem !important;
+        font-size: 10px !important;
+        max-width: 85% !important;
+        margin: 0 auto 4px auto !important;
+        /* Added bottom margin safety */
+      }
+    }
+  </style>
+</head>
+
+
+<body class="overflow-hidden">
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <img src="images/logo.webp" alt="Wish Group Logo" class="preloader-logo">
+    <div class="loading-bar-container">
+      <div class="loading-bar-progress"></div>
+    </div>
+  </div>
+  <header class="fixed top-0 w-full bg-white z-[999] transition-transform duration-300 ease-in-out shadow-lg"
+    style="view-transition-name: page-header;">
+    <div class="w-full max-w-[1200px] mx-auto px-4 md:px-8 flex items-center py-2.5 relative">
+      <div class="flex-none">
+        <a href="#top">
+          <img class="h-[50px] md:h-[80px] w-auto" src="images/logo.webp" alt="Wish Group Logo" width="200"
+            height="80" />
+        </a>
+      </div>
+
+      <nav class="hidden md:flex md:justify-center flex-1 absolute md:relative top-full left-0 right-0 bg-white flex-col items-center 
+       shadow-[0_2px_8px_rgba(0,0,0,0.1)] md:shadow-none">
+
+        <ul class="list-none flex gap-[15px] items-center m-0 p-0 md:flex-row flex-col w-full md:w-auto py-2.5 md:py-0">
+
+          <li class="w-full md:w-auto text-left md:text-left">
+            <a href="index.html#about" class="nav-link no-underline font-sans text-2xl md:text-[16px] text-[#333] font-normal 
+              px-3.5 py-2 rounded-lg transition-all duration-300 ease-in-out 
+              hover:bg-[#e0f0ff] hover:text-[#0073e6] active:bg-[#e0f0ff] 
+              active:text-[#0073e6] block w-full md:inline py-3 md:py-2 
+              text-left md:text-left rounded-none md:rounded-lg" data-i18n="nav_about">
+              About Us
+            </a>
+          </li>
+
+          <li class="w-full md:w-auto text-left md:text-left">
+            <a href="index.html#services" class="nav-link no-underline font-sans text-2xl md:text-[16px] text-[#333] font-normal px-3.5 
+              py-2 rounded-lg transition-all duration-300 ease-in-out hover:bg-[#e0f0ff] 
+              hover:text-[#0073e6] active:bg-[#e0f0ff] active:text-[#0073e6] 
+              block w-full md:inline py-3 md:py-2 text-left md:text-left 
+              rounded-none md:rounded-lg" data-i18n="nav_services">
+              Our Services
+            </a>
+          </li>
+
+          <li class="w-full md:w-auto text-left md:text-left">
+            <a href="index.html#testimonials" class="nav-link no-underline text-2xl md:text-[16px] text-[#333] font-normal 
+              px-3.5 py-2 rounded-lg transition-all duration-300 ease-in-out hover:bg-[#e0f0ff] 
+              hover:text-[#0073e6] active:bg-[#e0f0ff] active:text-[#0073e6] 
+              block w-full md:inline py-3 md:py-2 text-left md:text-left 
+              rounded-none md:rounded-lg" data-i18n="nav_testimonials">
+              Testimonials
+            </a>
+          </li>
+
+          <li class="w-full md:w-auto text-left md:text-left">
+            <a href="contact.html" class="nav-link no-underline text-2xl md:text-[16px] text-[#333] font-normal px-3.5 
+              py-2 rounded-lg transition-all duration-300 ease-in-out hover:bg-[#e0f0ff] 
+              hover:text-[#0073e6] active:bg-[#e0f0ff] active:text-[#0073e6] 
+              block w-full md:inline py-3 md:py-2 text-left md:text-left rounded-none md:rounded-lg"
+              data-i18n="nav_contact">
+              Contact Us
+            </a>
+          </li>
+
+          <li class="w-full md:w-auto text-left md:text-left">
+            <a href="#join" data-form-state="join"
+              class="nav-link no-underline text-2xl md:text-[16px] text-[#333] font-normal px-3.5 
+              py-2 rounded-lg transition-all duration-300 ease-in-out hover:bg-[#e0f0ff] 
+              hover:text-[#0073e6] active:bg-[#e0f0ff] 
+              active:text-[#0073e6] block w-full md:inline py-3 md:py-2 text-left md:text-left rounded-none md:rounded-lg" data-i18n="nav_join_us">
+              Join Us
+            </a>
+          </li>
+
+          <li class="w-full md:w-auto text-left md:text-left">
+            <a href="index.html#find-us" class="nav-link no-underline text-2xl md:text-[16px] text-[#333] font-normal px-3.5 
+              py-2 rounded-lg transition-all duration-300 ease-in-out hover:bg-[#e0f0ff] 
+              hover:text-[#0073e6] active:bg-[#e0f0ff] active:text-[#0073e6] 
+              block w-full md:inline py-3 md:py-2 text-left md:text-left rounded-none md:rounded-lg"
+              data-i18n="nav_find_us">
+              Find Us
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <div class="ml-auto flex items-center gap-3">
+        <div class="font-roboto relative mobile-middle">
+          <button class="bg-transparent border-0 p-0 cursor-pointer" onclick="toggleLanguageMenu(event)">
+            <div class="flex items-center gap-2 px-4 py-2.5 bg-white 
+              outline outline-1 outline-gray-300 rounded-2xl 
+              cursor-pointer transition-all duration-300 ease-in-out 
+              hover:outline-gray-400 hover:bg-gray-200 md:gap-2 
+              md:px-4 md:py-2.5 gap-1.5 px-3 py-1.5">
+              <img class="w-5 h-5 md:w-5 md:h-5" src="images/language.webp" alt="Language Icon" />
+              <span id="current-lang-text" class="text-sm font-medium text-gray-800">ENG</span>
+              <i class="fa fa-caret-down text-xs text-gray-800"></i>
+            </div>
+
+          </button>
+
+          <ul id="languageDropdown" class="absolute top-[110%] right-0 bg-white rounded-md border 
+            border-gray-300 shadow-lg list-none py-1.5 min-w-[100px] 
+            hidden z-[1000] md:right-0 md:left-auto md:transform-none 
+            left-1/2 transform -translate-x-1/2 top-[calc(100%+6px)]">
+            <li class="px-4 py-2 cursor-pointer text-sm text-left 
+              transition-colors duration-200 hover:bg-gray-100" onclick="switchLanguage('en', event)">
+              English
+            </li>
+
+            <li class="px-4 py-2 cursor-pointer text-sm text-left 
+              transition-colors duration-200 hover:bg-gray-100" onclick="switchLanguage('zh', event)">
+              中文
+            </li>
+          </ul>
+        </div>
+
+        <div class="hamburger flex flex-col justify-center gap-[5px] cursor-pointer w-[30px] h-[30px] md:hidden"
+          onclick="toggleHamburgerMenu(event)">
+          <span class="h-[3px] bg-[#333] rounded-[2px] transition duration-300 ease-in-out"></span>
+          <span class="h-[3px] bg-[#333] rounded-[2px] transition duration-300 ease-in-out"></span>
+          <span class="h-[3px] bg-[#333] rounded-[2px] transition duration-300 ease-in-out"></span>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <a href="#top" id="backToTop" aria-label="Back to top" class="fixed bottom-[30px] 
+    right-[30px] w-[50px] h-[50px] bg-[#0073e6] text-white text-[22px] 
+    font-bold rounded-full text-center leading-[50px] no-underline 
+    shadow-[0_4px_12px_rgba(0,0,0,0.2)] z-[999] hidden transition-colors 
+    duration-300 ease-in-out hover:bg-[#005bb5]">
+    ↑
+  </a>
+
+  <section id="hero"
+    class="relative w-full h-screen flex flex-col md:flex-row md:items-center bg-white overflow-hidden">
+
+    <!-- Background Image Layer -->
+    <!-- Mobile: Relative top 45vh. Desktop: Absolute right full height. -->
+    <!-- Mobile: Relative top 45vh. Desktop: Absolute right full height. -->
+    <div class="relative w-full h-[45vh] md:absolute md:top-0 md:right-0 md:w-[60%] md:h-full z-0">
+      <div class="absolute inset-0 bg-cover bg-[center_top] bg-no-repeat"
+        style="background-image: url('images/hero_final.png');">
+      </div>
+    </div>
+
+    <!-- Gradient Interface Layer (Desktop Only) -->
+    <!-- Solid White (Left) -> Transparent (Right) -->
+    <div class="hidden md:block absolute inset-0 z-[1] pointer-events-none"
+      style="background: linear-gradient(90deg, #FFFFFF 0%, #FFFFFF 48%, rgba(255,255,255,0) 75%);">
+    </div>
+
+    <!-- Left Side Content -->
+    <div
+      class="container relative z-10 w-full max-w-[1200px] mx-auto px-4 md:px-8 pointer-events-auto grow flex flex-col justify-center h-auto md:h-full">
+      <div class="w-full md:w-[60%] flex flex-col items-center text-center md:items-start md:text-left py-10 md:py-0">
+
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold font-sans text-[#1a1a1a] mb-6 leading-[1.1]"
+          data-i18n="hero.title">
+          Your One-Stop <br class="hidden md:block" /> <span class="text-[#1a1a1a]">Financial Partner</span>
+        </h1>
+
+        <p class="text-lg md:text-xl text-[#555] mb-10 max-w-[500px] leading-relaxed" data-i18n="hero.subtitle">
+          All-in-one solution for growth and protection under one roof
+        </p>
+
+        <div class="hero-buttons flex items-center justify-center md:justify-start gap-5 flex-wrap">
+          <a href="contact.html" class="btn primary inline-block px-10 py-4 text-lg 
+            rounded-full bg-[#1A2B4C] text-white font-bold no-underline transition-all
+            duration-300 hover:bg-[#005bb5] hover:shadow-xl hover:-translate-y-1" data-i18n="hero.getStarted">
+            Contact Us Today
+          </a>
+          <a href="#about" class="btn secondary inline-block px-10 py-4 text-lg 
+            rounded-full bg-white text-[#1A2B4C] border border-[#1A2B4C] font-bold no-underline transition-all
+            duration-300 hover:bg-[#F8FAFC] hover:shadow-lg hover:-translate-y-1" data-i18n="about.title">
+            About Us
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator (Dark) -->
+    <a href="#about" class="absolute bottom-10 left-10 md:left-[5%] z-[2] 
+      inline-block no-underline hidden md:block">
+      <div class="flex items-center gap-2 text-[#888] hover:text-[#0073e6] transition-colors">
+        <span class="text-sm font-medium tracking-widest uppercase">Scroll</span>
+        <i class="fa-solid fa-arrow-down animate-bounce"></i>
+      </div>
+    </a>
+
+  </section>
+
+  <section id="about" class="about-section bg-gradient-to-b from-amber-50 to-orange-50 py-16 md:py-[120px]">
+    <div class="container w-full max-w-[1200px] mx-auto px-4 md:px-8">
+      <div class="about-intro text-center mb-10 md:mb-[60px] flex flex-col gap-4 items-center">
+        <h2 class="text-[2rem] md:text-[2.5rem] text-[#222] font-bold" data-i18n="about.title">
+          About Us
+        </h2>
+
+        <p class="text-[1rem] md:text-[1.1rem] text-black/50 leading-[1.7] max-w-full 
+          md:max-w-[800px] mx-auto" data-i18n="about.intro_text">
+          Established in 2013, Wish Group Resources is Malaysia’s leading one-stop financial hub. We provide expert
+          banking, tax, investment, and estate planning services to help thousands of clients grow and secure their
+          wealth for future generations.
+        </p>
+      </div>
+
+      <!-- Timeline Container -->
+      <div class="relative w-full mx-auto mt-12 flex flex-col gap-12">
+        <!-- Vertical Line -->
+        <div
+          class="absolute top-0 bottom-0 left-[2rem] md:left-[2.25rem] w-px bg-gradient-to-b from-blue-200 via-purple-200 to-transparent">
+        </div>
+
+        <!-- Item 1: Mission -->
+        <div class="relative flex items-start group">
+          <!-- Icon -->
+          <div
+            class="flex-shrink-0 w-16 h-16 md:w-20 md:h-20 bg-white rounded-full border-4 border-blue-50 shadow-md flex items-center justify-center z-10 transition-transform duration-300 group-hover:scale-110">
+            <i class="fa-solid fa-bullseye text-2xl md:text-3xl text-blue-500"></i>
+          </div>
+          <!-- Content -->
+          <div
+            class="ml-6 md:ml-10 bg-white p-6 md:p-8 rounded-[30px] shadow-sm border border-gray-100 flex-grow transition-shadow duration-300 group-hover:shadow-md">
+            <h3 class="text-xl md:text-2xl font-bold text-[#1a1a1a] mb-3" data-i18n="about.mission_title">Our Mission
+            </h3>
+            <p class="text-[#555] leading-relaxed text-sm md:text-base" data-i18n="about.mission_text">
+              To provide peace of mind through comprehensive, personalized
+              financial and insurance planning, build long-term trust with
+              clients, and uphold the highest levels of professionalism and
+              ethical standards.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2: Vision -->
+        <div class="relative flex items-start group">
+          <!-- Icon -->
+          <div
+            class="flex-shrink-0 w-16 h-16 md:w-20 md:h-20 bg-white rounded-full border-4 border-purple-50 shadow-md flex items-center justify-center z-10 transition-transform duration-300 group-hover:scale-110">
+            <i class="fa-regular fa-eye text-2xl md:text-3xl text-purple-500"></i>
+          </div>
+          <!-- Content -->
+          <div
+            class="ml-6 md:ml-10 bg-white p-6 md:p-8 rounded-[30px] shadow-sm border border-gray-100 flex-grow transition-shadow duration-300 group-hover:shadow-md">
+            <h3 class="text-xl md:text-2xl font-bold text-[#1a1a1a] mb-3" data-i18n="about.vision_title">Our Vision</h3>
+            <p class="text-[#555] leading-relaxed text-sm md:text-base" data-i18n="about.vision_text">
+              To be a leading young financial services agency in Malaysia — the
+              preferred partner for both clients and business leaders. We train
+              leaders, not staff.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3: Values -->
+        <div class="relative flex items-start group">
+          <!-- Icon -->
+          <div
+            class="flex-shrink-0 w-16 h-16 md:w-20 md:h-20 bg-white rounded-full border-4 border-rose-50 shadow-md flex items-center justify-center z-10 transition-transform duration-300 group-hover:scale-110">
+            <i class="fa-regular fa-heart text-2xl md:text-3xl text-rose-500"></i>
+          </div>
+          <!-- Content -->
+          <div
+            class="ml-6 md:ml-10 bg-white p-6 md:p-8 rounded-[30px] shadow-sm border border-gray-100 flex-grow transition-shadow duration-300 group-hover:shadow-md">
+            <h3 class="text-xl md:text-2xl font-bold text-[#1a1a1a] mb-3" data-i18n="about.values_title">Our Core Values
+            </h3>
+            <p class="text-[#555] leading-relaxed text-sm md:text-base" data-i18n="about.values_text_paragraph">
+              We're a young financial agency in Malaysia, focused on being the top choice for clients and future
+              leaders.
+            </p>
+          </div>
+        </div>
+
+      </div>
+  </section>
+
+  <section id="stories"
+    class="stories-section py-16 md:py-[120px] bg-gradient-to-b from-orange-50 to-rose-50 overflow-hidden">
+    <div class="container w-full max-w-[1200px] mx-auto px-4 md:px-8 flex flex-col gap-[50px]">
+      <h2 class="section-title text-center text-[2.5rem] font-bold text-[#1a1a1a]" data-i18n="stories.title">
+        Wish for Good
+      </h2>
+
+      <!-- Interactive Card Stack Container -->
+      <div id="wishStoriesStack" class="relative w-full max-w-[450px] aspect-[4/5] perspective-1000 mx-auto">
+
+        <!-- Card 1 -->
+        <div
+          class="wish-card absolute top-0 left-0 w-full h-full rounded-[40px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-gray-100 transition-all duration-500 cursor-pointer ease-out-back group"
+          data-index="0" onclick="window.rotateStack(event)">
+
+          <div class="wish-card-img h-[40%] relative overflow-hidden">
+            <img src="images/bdonation.jpeg" alt="Blood Donation"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+            <!-- Shortened Ultra-Smooth Gradient -->
+            <div class="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-white via-white/80 to-transparent">
+            </div>
+
+
+          </div>
+
+          <div class="wish-card-content h-[60%] p-6 pt-5 flex flex-col justify-between bg-white text-[#1a1a1a]">
+            <div class="flex flex-col gap-2 mb-4">
+              <span
+                class="px-3 py-1 w-fit rounded-full bg-[#b91c1c]/10 text-[#b91c1c] text-[10px] font-bold uppercase tracking-widest">Community
+                Impact</span>
+              <h3 class="text-2xl font-bold leading-tight">One Mission: Save Lives</h3>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                For over 15 years, we have organized blood donation drives to support our local hospitals and save
+                lives. Join us in our mission to make a difference.
+              </p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div
+              class="wish-progress-bar-container w-full shrink-0 h-1.5 bg-gray-200 rounded-full overflow-hidden mb-4">
+              <div class="wish-progress-bar h-full bg-[#b91c1c] w-0"></div>
+            </div>
+
+            <div class="flex flex-col items-center gap-4">
+              <button onclick="window.openWishVideo('videos/donation.webm', event)"
+                class="wish-card-know-more-btn w-full bg-[#b91c1c] text-white py-3.5 rounded-full font-bold text-sm shadow-lg shadow-[#b91c1c]/20 transition-transform active:scale-95"
+                data-i18n="stories.know_more">
+                Know More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="wish-card absolute top-0 left-0 w-full h-full rounded-[40px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-gray-100 transition-all duration-500 cursor-pointer ease-out-back group"
+          data-index="1" onclick="window.rotateStack(event)">
+
+          <div class="wish-card-img h-[40%] relative overflow-hidden">
+            <img src="images/mdonation.jpeg" alt="Monthly Donation"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+            <!-- Shortened Ultra-Smooth Gradient -->
+            <div class="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-white via-white/80 to-transparent">
+            </div>
+
+
+          </div>
+
+          <div class="wish-card-content h-[60%] p-6 pt-5 flex flex-col justify-between bg-white text-[#1a1a1a]">
+            <div class="flex flex-col gap-2 mb-4">
+              <span
+                class="px-3 py-1 w-fit rounded-full bg-[#be185d]/10 text-[#be185d] text-[10px] font-bold uppercase tracking-widest">Our
+                Vision</span>
+              <h3 class="text-2xl font-bold leading-tight">One Kindness A Month</h3>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                We believe in consistency. Our 'One Kindness A Month' initiative encourages our team and
+                community to perform at least one charitable act every month.
+              </p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div
+              class="wish-progress-bar-container w-full shrink-0 h-1.5 bg-gray-200 rounded-full overflow-hidden mb-4">
+              <div class="wish-progress-bar h-full bg-[#be185d] w-0"></div>
+            </div>
+
+            <div class="flex flex-col items-center gap-4">
+              <button onclick="window.openWishVideo('videos/mdonation.webm', event)"
+                class="wish-card-know-more-btn w-full bg-[#be185d] text-white py-3.5 rounded-full font-bold text-sm shadow-lg shadow-[#be185d]/20 transition-transform active:scale-95"
+                data-i18n="stories.know_more">
+                Know More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="wish-card absolute top-0 left-0 w-full h-full rounded-[40px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-gray-100 transition-all duration-500 cursor-pointer ease-out-back group"
+          data-index="2" onclick="window.rotateStack(event)">
+
+          <div class="wish-card-img h-[40%] relative overflow-hidden">
+            <img src="images/ydonation.jpg" alt="Yearly Donation"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+            <!-- Shortened Ultra-Smooth Gradient -->
+            <div class="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-white via-white/80 to-transparent">
+            </div>
+
+
+          </div>
+
+          <div class="wish-card-content h-[60%] p-6 pt-5 flex flex-col justify-between bg-white text-[#1a1a1a]">
+            <div class="flex flex-col gap-2 mb-4">
+              <span
+                class="px-3 py-1 w-fit rounded-full bg-[#c2410c]/10 text-[#c2410c] text-[10px] font-bold uppercase tracking-widest">Season
+                of Love</span>
+              <h3 class="text-2xl font-bold leading-tight">A New Year, A Gift of Love</h3>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                As we welcome the New Year, we share love and essential supplies with underprivileged families, ensuring
+                everyone can celebrate with joy and dignity.
+              </p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div
+              class="wish-progress-bar-container w-full shrink-0 h-1.5 bg-gray-200 rounded-full overflow-hidden mb-4">
+              <div class="wish-progress-bar h-full bg-[#c2410c] w-0"></div>
+            </div>
+
+            <div class="flex flex-col items-center gap-4">
+              <button onclick="window.openWishVideo('videos/ydonation.webm', event)"
+                class="wish-card-know-more-btn w-full bg-[#c2410c] text-white py-3.5 rounded-full font-bold text-sm shadow-lg shadow-[#c2410c]/20 transition-transform active:scale-95"
+                data-i18n="stories.know_more">
+                Know More
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Popup (Moved outside grid) -->
+  <div
+    class="story-popup fixed inset-0 bg-black/80 hidden items-center justify-center z-[9999] backdrop-blur-sm transition-opacity duration-300"
+    id="storyPopup">
+    <div
+      class="story-popup-content bg-white w-full max-w-[1000px] h-auto md:max-h-[85vh] rounded-[30px] shadow-2xl overflow-hidden flex flex-col md:flex-row relative mx-4 animate-scaleIn">
+
+      <button
+        class="close-btn absolute top-4 right-4 z-50 w-10 h-10 bg-white/10 hover:bg-black/10 rounded-full flex items-center justify-center text-black text-2xl transition-all"
+        id="closeStory">
+        &times;
+      </button>
+
+      <div class="w-full md:w-2/3 bg-black flex items-center justify-center">
+        <video id="storyVideo" controls class="w-full max-h-[60vh] md:max-h-full">
+          <source src="" type="video/mp4" />
+          <p data-i18n="story_popup.video_unsupported">Browser not supported</p>
+        </video>
+      </div>
+
+      <div class="w-full md:w-1/3 p-8 overflow-y-auto bg-white">
+        <h3 id="popupTitle" class="text-2xl font-bold mb-4 text-[#1a1a1a]"></h3>
+        <div id="storyText" class="prose prose-sm text-[#555]"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <section id="services"
+    class="services-section py-16 md:py-[120px] bg-gradient-to-b from-rose-50 to-purple-50 flex flex-col gap-[50px] items-center">
+
+    <h2 class="section-title text-center text-[2.2rem] text-[#222] font-bold" data-i18n="services.title">
+      Our Services
+    </h2>
+
+    <div class="container w-full max-w-[1400px] mx-auto px-4 md:px-8 flex flex-col lg:flex-row gap-8 items-stretch">
+
+      <!-- Left Banner -->
+      <div
+        class="hidden lg:flex w-full lg:w-[350px] flex-none flex-col justify-center items-start text-left text-[#1A2B4C] py-8">
+        <div
+          class="bg-[#1A2B4C] text-white px-5 py-3 mb-2 inline-block font-bold text-3xl shadow-lg transform -skew-x-[10deg]">
+          <span class="inline-block transform skew-x-[10deg]">One Stop</span>
+        </div>
+        <div
+          class="bg-white text-[#1A2B4C] px-5 py-3 mb-2 inline-block font-bold text-4xl shadow-lg transform -skew-x-[10deg]">
+          <span class="inline-block transform skew-x-[10deg]">Financial</span>
+        </div>
+        <div
+          class="bg-[#1A2B4C] text-[#FFC107] px-5 py-3 mb-10 inline-block font-bold text-4xl shadow-lg transform -skew-x-[10deg]">
+          <span class="inline-block transform skew-x-[10deg]">Solution</span>
+        </div>
+
+
+      </div>
+
+      <!-- Right Grid -->
+      <div class="flex-grow">
+        <div class="services-grid grid grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-3 md:gap-8">
+
+          <!-- Service 1: Banking & Finance -->
+          <div class="service-card-new group">
+            <div class="hover-badge">
+              ?
+            </div>
+            <div class="service-img-wrapper">
+              <img src="images/banking & finance.jpg" alt="Banking & Finance" class="service-img-new" />
+            </div>
+
+            <!-- Default Label -->
+            <div class="service-label-default">
+              <h3 class="service-title-default" data-i18n="services.banking.title">Banking & Finance</h3>
+            </div>
+
+            <!-- Hover Details -->
+            <div class="service-details-card">
+              <h3 class="text-[#1A2B4C] font-bold text-lg mb-3 uppercase" data-i18n="services.banking.title">BANKING &
+                FINANCE</h3>
+              <ul class="service-details-list">
+                <li data-i18n="services.banking.item1">Loan Consultation</li>
+                <li data-i18n="services.banking.item2">Mortgage Planning</li>
+                <li data-i18n="services.banking.item3">Debt Restructuring</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 2: Risk Management -->
+          <div class="service-card-new group">
+            <div class="hover-badge">
+              ?
+            </div>
+            <div class="service-img-wrapper">
+              <img src="images/risk 2.png" alt="Risk Management" class="service-img-new"
+                style="object-position: 50% 100%;" />
+            </div>
+
+            <div class="service-label-default">
+              <h3 class="service-title-default" data-i18n="services.risk.title">Risk Management</h3>
+            </div>
+
+            <div class="service-details-card">
+              <h3 class="text-[#1A2B4C] font-bold text-lg mb-3 uppercase" data-i18n="services.risk.title">RISK
+                MANAGEMENT</h3>
+              <ul class="service-details-list">
+                <li data-i18n="services.risk.item1">Insurance Analysis</li>
+                <li data-i18n="services.risk.item2">Protection Planning</li>
+                <li data-i18n="services.risk.item3">Critical Illness</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 3: Legal Advisory -->
+          <div class="service-card-new group">
+            <div class="hover-badge">
+              ?
+            </div>
+            <div class="service-img-wrapper">
+              <img src="images/legal (1).webp" alt="Legal Advisory" class="service-img-new" />
+            </div>
+
+            <div class="service-label-default flex-col">
+              <h3 class="service-title-default" data-i18n="services.legal.title">Legal Advisory</h3>
+              <span class="text-[10px] md:text-xs text-[#1A2B4C] font-medium"
+                data-i18n="services.trusted_partner">(Trusted
+                Partner)</span>
+            </div>
+
+            <div class="service-details-card">
+              <h3 class="text-[#1A2B4C] font-bold text-lg mb-3 uppercase" data-i18n="services.legal.title">LEGAL
+                ADVISORY</h3>
+              <ul class="service-details-list">
+                <li data-i18n="services.legal.item1">Legal Documentation</li>
+                <li data-i18n="services.legal.item2">Contract Review</li>
+                <li data-i18n="services.legal.item3">Will Writing</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 4: Tax Advisory -->
+          <div class="service-card-new group">
+            <div class="hover-badge">
+              ?
+            </div>
+            <div class="service-img-wrapper">
+              <img src="images/tax.webp" alt="Tax Advisory" class="service-img-new" />
+            </div>
+
+            <div class="service-label-default">
+              <h3 class="service-title-default" data-i18n="services.tax.title">Tax Advisory</h3>
+            </div>
+
+            <div class="service-details-card">
+              <h3 class="text-[#1A2B4C] font-bold text-lg mb-3 uppercase" data-i18n="services.tax.title">TAX ADVISORY
+              </h3>
+              <ul class="service-details-list">
+                <li data-i18n="services.tax.item1">Personal Tax</li>
+                <li data-i18n="services.tax.item2">Business Tax</li>
+                <li data-i18n="services.tax.item3">Tax Optimization</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 5: Investment -->
+          <div class="service-card-new group">
+            <div class="hover-badge">
+              ?
+            </div>
+            <div class="service-img-wrapper">
+              <img src="images/investment 2.png" alt="Investment" class="service-img-new"
+                style="object-position: 50% 100%;" />
+            </div>
+
+            <div class="service-label-default">
+              <h3 class="service-title-default" data-i18n="services.investment.title">Investment</h3>
+            </div>
+
+            <div class="service-details-card">
+              <h3 class="text-[#1A2B4C] font-bold text-lg mb-3 uppercase" data-i18n="services.investment.title">
+                INVESTMENT</h3>
+              <ul class="service-details-list">
+                <li data-i18n="services.investment.item1">Portfolio Design</li>
+                <li data-i18n="services.investment.item2">Unit Trusts</li>
+                <li data-i18n="services.investment.item3">Retirement Planning</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 6: Estate Planning -->
+          <div class="service-card-new group">
+            <div class="hover-badge">
+              ?
+            </div>
+            <div class="service-img-wrapper">
+              <img src="images/estate planning.jpg" alt="Estate Planning" class="service-img-new"
+                style="object-position: 50% 100%;" />
+            </div>
+
+            <div class="service-label-default">
+              <h3 class="service-title-default" data-i18n="services.estate.title">Estate Planning</h3>
+            </div>
+
+            <div class="service-details-card">
+              <h3 class="text-[#1A2B4C] font-bold text-lg mb-3 uppercase" data-i18n="services.estate.title">ESTATE
+                PLANNING</h3>
+              <ul class="service-details-list">
+                <li data-i18n="services.estate.item1">Will Planning</li>
+                <li data-i18n="services.estate.item2">Asset Distribution</li>
+                <li data-i18n="services.estate.item3">Inheritance Protection</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="events" class="event-section py-16 md:py-[120px] bg-gradient-to-b from-purple-50 to-indigo-50">
+    <div class="container w-full max-w-[1200px] mx-auto px-4 md:px-8 flex flex-col gap-[40px]">
+
+      <!-- Header & Tabs -->
+      <div class="flex flex-col items-center gap-8">
+        <h2 class="text-center text-[2.5rem] font-bold text-[#111]" data-i18n="events.title">
+          Life at Wish Group
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full">
+          <button
+            class="event-tab w-full py-2.5 rounded-full font-bold transition-all duration-300 bg-white text-slate-500 hover:bg-slate-50 shadow-sm border border-slate-100 flex justify-center items-center text-base md:text-lg"
+            data-category="charity" data-i18n="events.tab_charity">
+            Charity
+          </button>
+          <button
+            class="event-tab w-full py-2.5 rounded-full font-bold transition-all duration-300 bg-white text-slate-500 hover:bg-slate-50 shadow-sm border border-slate-100 flex justify-center items-center text-base md:text-lg"
+            data-category="celebration" data-i18n="events.tab_celebration">
+            Celebration
+          </button>
+          <button
+            class="event-tab w-full py-2.5 rounded-full font-bold transition-all duration-300 bg-white text-slate-500 hover:bg-slate-50 shadow-sm border border-slate-100 flex justify-center items-center text-base md:text-lg"
+            data-category="team" data-i18n="events.tab_team">
+            Team Building
+          </button>
+          <button
+            class="event-tab w-full py-2.5 rounded-full font-bold transition-all duration-300 bg-white text-slate-500 hover:bg-slate-50 shadow-sm border border-slate-100 flex justify-center items-center text-base md:text-lg"
+            data-category="training" data-i18n="events.tab_training">
+            Training
+          </button>
+        </div>
+      </div>
+
+      <!-- Manual Horizontal Slider Container -->
+      <div class="relative w-full group">
+        <!-- Arrow Left -->
+
+
+        <!-- Scrollable Area -->
+        <div id="events-container"
+          class="flex gap-4 md:gap-12 overflow-x-auto snap-x snap-mandatory no-scrollbar py-4 px-2 md:px-0"
+          style="touch-action: pan-x pan-y;">
+          <!-- JS will populate images here -->
+        </div>
+
+        <!-- Arrow Right -->
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Re-adding Modal for Image View -->
+  <div class="modal fixed hidden top-0 left-0 w-full h-full bg-black/95 
+    justify-center items-center flex-col z-[9999] overflow-hidden p-[30px]" id="modal">
+    <span class="modal-close fixed text-white text-[2.5rem] font-bold 
+      cursor-pointer select-none bg-transparent transition-transform 
+      duration-300 z-[10000] top-5 right-[30px] hover:scale-110" id="modalClose">
+      ×
+    </span>
+
+    <img
+      class="modal-img max-w-full max-h-[80vh] object-contain mb-5 shadow-[0_0_20px_rgba(255,255,255,0.2)] rounded-lg"
+      id="modalImg" />
+
+    <!-- Controls Row: Arrow Left | Title | Arrow Right -->
+    <div class="flex items-center justify-center gap-8 mt-2 z-[10000]">
+      <a class="text-white text-[2.5rem] font-bold cursor-pointer hover:text-indigo-400 hover:scale-110 transition-all select-none"
+        id="modalPrev">
+        ❮
+      </a>
+
+      <div class="modal-desc text-white text-xl font-bold text-center min-w-[150px]" id="modalDesc">
+        <!-- Dynamic Title -->
+      </div>
+
+      <a class="text-white text-[2.5rem] font-bold cursor-pointer hover:text-indigo-400 hover:scale-110 transition-all select-none"
+        id="modalNext">
+        ❯
+      </a>
+    </div>
+  </div>
+
+  <section id="testimonials" class="testimonials-section py-16 md:py-[120px] bg-gradient-to-b from-indigo-50 to-sky-50">
+    <div class="container w-full max-w-[1200px] mx-auto px-4 md:px-8 flex flex-col items-center gap-[80px]">
+      <div class="text-center flex flex-col gap-4">
+        <h2 class="section-title text-[2.5rem] text-[#222] font-bold" data-i18n="testimonials.title">
+          Why Client Trust Us
+        </h2>
+        <p class="text-[1.2rem] text-[#555]" data-i18n="testimonials.subtitle">
+          Honest advice, professional guidance
+        </p>
+      </div>
+
+      <div id="testimonialGrid" class="grid grid-cols-1 md:grid-cols-12 gap-8 transition-all duration-300 w-full">
+      </div>
+    </div>
+  </section>
+
+  <!-- Unified Connect Section (Contact + Join Us) -->
+  <section id="join"
+    class="py-16 md:py-[120px] bg-gradient-to-b from-sky-50 to-slate-50 h-scroll-anchor scroll-mt-[100px]">
+    <div class="container w-full max-w-[1200px] mx-auto px-4 md:px-8 flex flex-col gap-20">
+      <div class="text-center">
+        <h2 class="text-[2.2rem] md:text-[2.8rem] text-[#1a1a1a] font-bold mb-3" data-i18n="join.title_page">Join Our
+          Company
+        </h2>
+        <p class="text-[1.1rem] text-[#666]" data-i18n="join.subtitle_page">We're looking for like-minded partners.
+          We're not just hiring employees; we're looking for future industry leaders.</p>
+      </div>
+
+
+
+
+      <!-- Why Choose Us Pillars -->
+      <div>
+        <h3 class="text-2rem md:text-3xl font-bold text-center text-[#1a1a1a] mb-8" data-i18n="join.why_title">Why
+          Choose
+          Wish Group?</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-[1000px] mx-auto">
+          <!-- Pillar 1 -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition-shadow">
+            <div
+              class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-4 text-blue-600 text-2xl">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h4 class="font-bold text-lg mb-2 text-[#1a1a1a]" data-i18n="join.pillar1_title">Cross-domain Learning</h4>
+            <p class="text-sm text-gray-600 leading-relaxed" data-i18n="join.pillar1_desc">Exposure to banking,
+              taxation, law, and insurance financial solutions.</p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition-shadow">
+            <div
+              class="w-12 h-12 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-4 text-green-600 text-2xl">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <h4 class="font-bold text-lg mb-2 text-[#1a1a1a]" data-i18n="join.pillar2_title">Mentorship Culture</h4>
+            <p class="text-sm text-gray-600 leading-relaxed" data-i18n="join.pillar2_desc">Comprehensive Mentorship
+              system to guide new joiners.</p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div
+            class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition-shadow">
+            <div
+              class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-4 text-red-600 text-2xl">
+              <i class="fa-solid fa-earth-americas"></i>
+            </div>
+            <h4 class="font-bold text-lg mb-2 text-[#1a1a1a]" data-i18n="join.pillar3_title">Social Impact</h4>
+            <p class="text-sm text-gray-600 leading-relaxed" data-i18n="join.pillar3_desc">Participate in "Wish for
+              Good" charity projects.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Growth Path Section -->
+      <div class="max-w-[1000px] mx-auto w-full">
+        <h3 class="text-2xl md:text-3xl font-bold text-center text-[#1a1a1a] mb-10" data-i18n="join.growth_title">Growth
+          Expectations</h3>
+
+        <!-- Desktop Chart Container (Hidden on Mobile) -->
+        <div
+          class="hidden md:flex flex-col md:flex-row items-end justify-center gap-4 md:gap-8 h-auto md:h-[400px] px-4 md:px-0">
+
+          <!-- Bar 1: Intern (40%) -->
+          <div class="w-full md:w-1/4 flex flex-col items-center group">
+            <div
+              class="w-full bg-gradient-to-t from-indigo-500 to-indigo-400 rounded-t-[30px] shadow-lg relative overflow-hidden transition-all duration-500 hover:scale-[1.02] flex flex-col justify-start p-4 h-[180px] md:h-[160px]">
+              <div class="text-white/90 font-bold text-lg mb-1">01</div>
+              <div class="text-white font-bold text-lg leading-tight mb-2" data-i18n="join.growth_stage1_title">
+                Intern/Junior</div>
+              <p class="text-indigo-100 text-xs leading-snug" data-i18n="join.growth_stage1_desc">Mentorship led,
+                foundations.</p>
+            </div>
+          </div>
+
+          <!-- Bar 2: Senior (60%) -->
+          <div class="w-full md:w-1/4 flex flex-col items-center group">
+            <div
+              class="w-full bg-gradient-to-t from-blue-500 to-blue-400 rounded-t-[30px] shadow-lg relative overflow-hidden transition-all duration-500 hover:scale-[1.02] flex flex-col justify-start p-4 h-[180px] md:h-[240px]">
+              <div class="text-white/90 font-bold text-lg mb-1">02</div>
+              <div class="text-white font-bold text-lg leading-tight mb-2" data-i18n="join.growth_stage2_title">Senior
+                Consultant</div>
+              <p class="text-blue-100 text-xs leading-snug" data-i18n="join.growth_stage2_desc">Independent, high-end
+                clients.</p>
+            </div>
+          </div>
+
+          <!-- Bar 3: Leader (80%) -->
+          <div class="w-full md:w-1/4 flex flex-col items-center group">
+            <div
+              class="w-full bg-gradient-to-t from-purple-500 to-purple-400 rounded-t-[30px] shadow-lg relative overflow-hidden transition-all duration-500 hover:scale-[1.02] flex flex-col justify-start p-4 h-[180px] md:h-[320px]">
+              <div class="text-white/90 font-bold text-lg mb-1">03</div>
+              <div class="text-white font-bold text-lg leading-tight mb-2" data-i18n="join.growth_stage3_title">Team
+                Leader</div>
+              <p class="text-purple-100 text-xs leading-snug" data-i18n="join.growth_stage3_desc">Leadership & decision
+                making.</p>
+            </div>
+          </div>
+
+          <!-- Bar 4: Partner (100%) -->
+          <div class="w-full md:w-1/4 flex flex-col items-center group">
+            <div
+              class="w-full bg-gradient-to-t from-amber-500 to-amber-400 rounded-t-[30px] shadow-lg relative overflow-hidden transition-all duration-500 hover:scale-[1.02] flex flex-col justify-start p-4 h-[180px] md:h-[400px]">
+              <div class="text-white/90 font-bold text-lg mb-1">04</div>
+              <div class="text-white font-bold text-lg leading-tight mb-2" data-i18n="join.growth_stage4_title">Partner
+              </div>
+              <p class="text-amber-100 text-xs leading-snug" data-i18n="join.growth_stage4_desc">Co-owner, career peak.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Mobile Sticky Stacking Cards (Visible on Mobile Only) -->
+        <div class="block md:hidden px-4 relative">
+
+          <div class="relative" style="padding-bottom: 60px;">
+
+            <div style="position: sticky; top: 100px; z-index: 10; margin-bottom: 230px;">
+              <div
+                class="bg-gradient-to-r from-indigo-500 to-indigo-400 text-white p-6 rounded-[30px] shadow-lg border border-indigo-300/20 h-[500px] flex flex-col justify-start">
+                <div class="flex items-start justify-between mb-2">
+                  <span class="text-indigo-100 font-bold text-lg">01</span>
+                  <i class="fa-solid fa-graduation-cap opacity-50 text-2xl animate-spin-pause"></i>
+                </div>
+                <img src="images/growth_1.jpg" alt="Intern Growth"
+                  class="w-full h-40 object-cover rounded-[20px] mb-4 shadow-md border-2 border-white/20">
+                <h4 class="text-xl font-bold mb-1" data-i18n="join.growth_stage1_title">Intern/Junior</h4>
+                <p class="text-indigo-50 text-sm mb-4" data-i18n="join.growth_stage1_desc_mobile">Kickstart your
+                  financial
+                  career with professional mentorship.
+                  Focus on
+                  mastering essential products, building client trust, and establishing a solid professional foundation.
+                </p>
+              </div>
+            </div>
+
+            <div style="position: sticky; top: 170px; z-index: 20; margin-bottom: 160px;">
+              <div
+                class="bg-gradient-to-r from-blue-500 to-blue-400 text-white p-6 rounded-[30px] shadow-lg border border-blue-300/20 h-[500px] flex flex-col justify-start">
+                <div class="flex items-start justify-between mb-2">
+                  <span class="text-blue-100 font-bold text-lg">02</span>
+                  <i class="fa-solid fa-briefcase opacity-50 text-2xl animate-spin-pause"></i>
+                </div>
+                <img src="images/growth_2.jpg" alt="Senior Growth"
+                  class="w-full h-40 object-cover rounded-[20px] mb-4 shadow-md border-2 border-white/20">
+                <h4 class="text-xl font-bold mb-1" data-i18n="join.growth_stage2_title">Senior Consultant</h4>
+                <p class="text-blue-50 text-sm mb-4" data-i18n="join.growth_stage2_desc_mobile">Achieve professional
+                  independence by managing diverse
+                  high-net-worth
+                  portfolios. Deliver expert financial solutions and build your personal brand in the industry.</p>
+              </div>
+            </div>
+
+            <div style="position: sticky; top: 240px; z-index: 30; margin-bottom: 90px;">
+              <div
+                class="bg-gradient-to-r from-purple-500 to-purple-400 text-white p-6 rounded-[30px] shadow-lg border border-purple-300/20 h-[500px] flex flex-col justify-start">
+                <div class="flex items-start justify-between mb-2">
+                  <span class="text-purple-100 font-bold text-lg">03</span>
+                  <i class="fa-solid fa-users opacity-50 text-2xl animate-spin-pause"></i>
+                </div>
+                <img src="images/growth_3.jpg" alt="Leader Growth"
+                  class="w-full h-40 object-cover rounded-[20px] mb-4 shadow-md border-2 border-white/20">
+                <h4 class="text-xl font-bold mb-1" data-i18n="join.growth_stage3_title">Team Leader</h4>
+                <p class="text-purple-50 text-sm mb-4" data-i18n="join.growth_stage3_desc_mobile">Empower others to
+                  succeed by
+                  leading a high-performance team.
+                  Focus on
+                  talent recruitment, management, and enjoying rewarding overriding commissions as your team grows.</p>
+              </div>
+            </div>
+
+            <div style="position: sticky; top: 310px; z-index: 40; margin-bottom: 20px;">
+              <div
+                class="bg-gradient-to-r from-amber-500 to-amber-400 text-white p-6 rounded-[30px] shadow-lg border border-amber-300/20 h-[500px] flex flex-col justify-start">
+                <div class="flex items-start justify-between mb-2">
+                  <span class="text-amber-100 font-bold text-lg">04</span>
+                  <i class="fa-solid fa-hand-holding-dollar opacity-50 text-2xl animate-spin-pause"></i>
+                </div>
+                <img src="images/growth_4.jpg" alt="Partner Growth"
+                  class="w-full h-40 object-cover rounded-[20px] mb-4 shadow-md border-2 border-white/20">
+                <h4 class="text-xl font-bold mb-1" data-i18n="join.growth_stage4_title">Partner</h4>
+                <p class="text-amber-50 text-sm mb-4" data-i18n="join.growth_stage4_desc_mobile">Reach the pinnacle of
+                  your
+                  career as a strategic business partner.
+                  Participate in corporate profit-sharing, equity ownership, and shape the future vision of Wish Group.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="relative z-50 mt-8 mb-12">
+            <p class="text-center text-[#555] text-lg leading-relaxed" data-i18n="join.culture_p2">
+              If you are passionate about the financial industry and eager to grow in a transparent and fair
+              environment, we look forward to having you join us.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Closing Text (Visible on Desktop) -->
+        <div class="hidden md:block relative z-50 mt-12 mb-12">
+          <p class="text-center text-[#555] text-lg leading-relaxed max-w-[800px] mx-auto" data-i18n="join.culture_p2">
+            If you are passionate about the financial industry and eager to grow in a transparent and fair environment,
+            we look forward to having you join us.
+          </p>
+        </div>
+
+
+      </div>
+
+    </div>
+    </div>
+
+
+    <!-- Join Us Section - MOBILE VERSION (Original Layout) -->
+    <div class="block md:hidden mx-4">
+      <div
+        class="bg-white rounded-[40px] shadow-[0_20px_60px_rgba(0,0,0,0.05)] overflow-hidden border border-[#f0f0f0]">
+
+        <div class="p-8 flex flex-col h-full">
+          <h3 class="text-[1.8rem] font-bold text-[#1a1a1a] mb-6 text-center" data-i18n="join.title">
+            Join Us
+          </h3>
+          <p class="text-[#666] mb-8 text-center" data-i18n="join.description">
+            We are always looking for new talent! Unleash your potential and build a rewarding career with us.
+          </p>
+
+          <form id="joinFormMobile" action="submit_cv.php" method="POST" enctype="multipart/form-data"
+            class="flex flex-col gap-4">
+            <input
+              class="border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999]"
+              type="text" name="name" placeholder="Your Name *" required
+              data-i18n-placeholder="form.name_placeholder" />
+            <input
+              class="border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999]"
+              type="email" name="email" placeholder="Your Email *" required
+              data-i18n-placeholder="form.email_placeholder" />
+            <input
+              class="border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999]"
+              type="tel" name="phone" placeholder="Phone Number *" required
+              data-i18n-placeholder="form.phone_placeholder" />
+
+            <textarea
+              class="border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999] min-h-[100px] resize-y"
+              name="message" placeholder="Any Message To Our Company"
+              data-i18n-placeholder="join.message_placeholder"></textarea>
+
+            <div class="relative">
+              <select name="position" required
+                class="w-full border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all appearance-none cursor-pointer text-[#666] pr-10">
+                <option value="" selected disabled data-i18n="join.position_default">Select Position *</option>
+                <!-- Full Time Roles -->
+                <option value="Admin (WFH / Hybrid / WFO)">Admin (WFH / Hybrid / WFO)</option>
+                <option value="Online job posting (WFH)">Online job posting (WFH)</option>
+                <option value="Sales person (WFH / Hybrid / WFO)">Sales person (WFH / Hybrid / WFO)</option>
+                <option value="Telemarketer (Hybrid / WFO)">Telemarketer (Hybrid / WFO)</option>
+                <option value="Mortgage Consultant (Hybrid / WFO)">Mortgage Consultant (Hybrid / WFO)</option>
+                <option value="Account Clerk (WFH / Hybrid)">Account Clerk (WFH / Hybrid)</option>
+                <option value="Video/Photo Editor (WFH / Hybrid / WFO)">Video/Photo Editor (WFH / Hybrid / WFO)</option>
+                <option value="Photographer (WFH / Hybrid)">Photographer (WFH / Hybrid)</option>
+
+                <!-- Intern Roles -->
+                <optgroup label="Internship (WFH / Hybrid / WFO)">
+                  <option value="Intern - Business analytics">Intern - Business analytics</option>
+                  <option value="Intern - Financial Economics">Intern - Financial Economics</option>
+                  <option value="Intern - Finance">Intern - Finance</option>
+                  <option value="Intern - Marketing">Intern - Marketing</option>
+                  <option value="Intern - IT front-end (KL & Selangor area only)">Intern - IT front-end (KL & Selangor
+                    area only)</option>
+                  <option value="Intern - IT web developer (KL & Selangor area only)">Intern - IT web developer (KL &
+                    Selangor area only)</option>
+                  <option value="Intern - Business studies">Intern - Business studies</option>
+                  <option value="Intern - Accounting and finance">Intern - Accounting and finance</option>
+                  <option value="Intern - Business Management">Intern - Business Management</option>
+                  <option value="Intern - Communication">Intern - Communication</option>
+                  <option value="Intern - HR Management (KL & Selangor area only)">Intern - HR Management (KL & Selangor
+                    area only)</option>
+                </optgroup>
+              </select>
+              <span class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#666]">⏷</span>
+            </div>
+
+            <div
+              class="border-2 border-dashed border-[#ddd] rounded-xl p-6 text-center hover:border-[#5c7ef7] transition-all relative bg-[#f9f9f9]/50 group">
+              <input type="file" name="cv" id="cv_upload_mobile" class="absolute inset-0 opacity-0 cursor-pointer"
+                required />
+              <div class="text-[#888] group-hover:text-[#5c7ef7] transition-colors">
+                <i class="fas fa-cloud-upload-alt text-2xl mb-2"></i>
+                <p class="text-xs font-semibold uppercase tracking-wide" data-i18n="join.upload_title">Upload CV *
+                  (PDF/DOCX)</p>
+                <span id="file-chosen-mobile" class="block text-xs text-gray-400 mt-1 italic"></span>
+              </div>
+            </div>
+
+            <div class="mt-4 text-center">
+              <button type="submit"
+                class="inline-block bg-[#1a1a1a] hover:bg-[#333] text-white px-10 py-3.5 rounded-full font-bold transition-all hover:shadow-lg active:scale-95 text-sm md:text-base w-full"
+                data-i18n="form.submit_btn">
+                Submit Application
+              </button>
+            </div>
+          </form>
+
+          <div class="mt-6 text-center">
+            <p class="text-[#666] text-sm">
+              <span data-i18n="join.have_questions">Have questions?</span> <a href="contact.html"
+                class="text-[#0073e6] font-semibold hover:underline" data-i18n="join.contact_support">Contact
+                Support</a>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Join Us Section - DESKTOP VERSION (New 2-Column Layout) -->
+    <div
+      class="hidden md:block max-w-[1200px] mx-auto bg-white rounded-[30px] shadow-[0_20px_60px_rgba(0,0,0,0.05)] overflow-hidden border border-[#f0f0f0]">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+
+        <!-- Left Column: Info & Context -->
+        <div class="lg:col-span-5 p-8 md:p-12 bg-slate-50 flex flex-col justify-between relative overflow-hidden">
+
+          <!-- Decor Sphere -->
+          <div
+            class="absolute -top-10 -left-10 w-40 h-40 bg-blue-100 rounded-full blur-3xl opacity-50 pointer-events-none">
+          </div>
+
+          <div>
+            <h3 class="text-[2rem] md:text-[2.5rem] font-bold text-[#1a1a1a] mb-6 leading-tight relative z-10"
+              data-i18n="join.title">
+              Join Us
+            </h3>
+            <p class="text-[#666] text-lg mb-8 leading-relaxed relative z-10" data-i18n="join.description">
+              We are always looking for new talent! Unleash your potential and build a rewarding career with us.
+            </p>
+
+            <div class="flex flex-col gap-6 mt-8 relative z-10">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 shrink-0">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#1a1a1a] mb-1" data-i18n="join.our_office">Our Office</h4>
+                  <p class="text-sm text-[#666]">32A-1, Jalan Nautika B U20/B,
+                    Pusat Komersial TSB,
+                    47000 Shah Alam, Selangor</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 shrink-0">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#1a1a1a] mb-1" data-i18n="join.email_us">Email Us</h4>
+                  <p class="text-[0.95rem] text-[#666] font-medium">info@wishgroup.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-12 relative z-10">
+            <p class="text-[#666] text-sm">
+              <span data-i18n="join.have_questions">Have questions?</span> <a href="contact.html"
+                class="text-[#0073e6] font-semibold hover:underline" data-i18n="join.contact_support">Contact
+                Support</a>
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Form -->
+        <div class="lg:col-span-7 p-8 md:p-12 bg-white">
+          <form id="joinForm" action="submit_cv.php" method="POST" enctype="multipart/form-data"
+            class="flex flex-col gap-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <input
+                class="md:col-span-1 border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999]"
+                type="text" name="name" placeholder="Your Name *" required
+                data-i18n-placeholder="form.name_placeholder" />
+              <input
+                class="md:col-span-1 border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999]"
+                type="email" name="email" placeholder="Your Email *" required
+                data-i18n-placeholder="form.email_placeholder" />
+              <input
+                class="md:col-span-2 border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999]"
+                type="tel" name="phone" placeholder="Phone Number *" required
+                data-i18n-placeholder="form.phone_placeholder" />
+
+              <textarea
+                class="md:col-span-2 border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all placeholder:text-[#999] min-h-[120px] resize-y"
+                name="message" placeholder="Any Message To Our Company"
+                data-i18n-placeholder="join.message_placeholder"></textarea>
+
+              <div class="md:col-span-2 relative">
+                <select name="position" required
+                  class="w-full border border-[#eee] bg-[#f9f9f9] rounded-xl px-4 py-3.5 focus:bg-white focus:border-[#5c7ef7] outline-none transition-all appearance-none cursor-pointer text-[#666] pr-10">
+                  <option value="" selected disabled data-i18n="join.position_default">Select Position *</option>
+                  <!-- Full Time Roles -->
+                  <option value="Admin (WFH / Hybrid / WFO)">Admin (WFH / Hybrid / WFO)</option>
+                  <option value="Online job posting (WFH)">Online job posting (WFH)</option>
+                  <option value="Sales person (WFH / Hybrid / WFO)">Sales person (WFH / Hybrid / WFO)</option>
+                  <option value="Telemarketer (Hybrid / WFO)">Telemarketer (Hybrid / WFO)</option>
+                  <option value="Mortgage Consultant (Hybrid / WFO)">Mortgage Consultant (Hybrid / WFO)</option>
+                  <option value="Account Clerk (WFH / Hybrid)">Account Clerk (WFH / Hybrid)</option>
+                  <option value="Video/Photo Editor (WFH / Hybrid / WFO)">Video/Photo Editor (WFH / Hybrid / WFO)
+                  </option>
+                  <option value="Photographer (WFH / Hybrid)">Photographer (WFH / Hybrid)</option>
+
+                  <!-- Intern Roles -->
+                  <optgroup label="Internship (WFH / Hybrid / WFO)">
+                    <option value="Intern - Business analytics">Intern - Business analytics</option>
+                    <option value="Intern - Financial Economics">Intern - Financial Economics</option>
+                    <option value="Intern - Finance">Intern - Finance</option>
+                    <option value="Intern - Marketing">Intern - Marketing</option>
+                    <option value="Intern - IT front-end (KL & Selangor area only)">Intern - IT front-end (KL & Selangor
+                      area only)</option>
+                    <option value="Intern - IT web developer (KL & Selangor area only)">Intern - IT web developer (KL &
+                      Selangor area only)</option>
+                    <option value="Intern - Business studies">Intern - Business studies</option>
+                    <option value="Intern - Accounting and finance">Intern - Accounting and finance</option>
+                    <option value="Intern - Business Management">Intern - Business Management</option>
+                    <option value="Intern - Communication">Intern - Communication</option>
+                    <option value="Intern - HR Management (KL & Selangor area only)">Intern - HR Management (KL &
+                      Selangor area only)</option>
+                  </optgroup>
+                </select>
+                <span class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#666]">⏷</span>
+              </div>
+
+              <div
+                class="md:col-span-2 border-2 border-dashed border-[#ddd] rounded-xl p-6 text-center hover:border-[#5c7ef7] transition-all relative bg-[#f9f9f9]/50 group">
+                <input type="file" name="cv" id="cv_upload" class="absolute inset-0 opacity-0 cursor-pointer"
+                  required />
+                <div class="text-[#888] group-hover:text-[#5c7ef7] transition-colors">
+                  <i class="fas fa-cloud-upload-alt text-2xl mb-2"></i>
+                  <p class="text-xs font-semibold uppercase tracking-wide" data-i18n="join.upload_title">Upload CV *
+                    (PDF/DOCX)</p>
+                  <span id="file-chosen" class="block text-xs text-gray-400 mt-1 italic"
+                    data-i18n="join.no_file_chosen">No File Chosen</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 text-right">
+              <button type="submit"
+                class="inline-block bg-[#1a1a1a] hover:bg-[#333] text-white px-10 py-3.5 rounded-full font-bold transition-all hover:shadow-lg active:scale-95 text-sm md:text-base"
+                data-i18n="form.submit_btn">
+                Submit Application
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <footer id="find-us" class="bg-slate-50 text-slate-600 py-16 font-sans border-t border-slate-200">
+    <div class="container mx-auto px-4 md:px-0 max-w-[1200px]">
+
+      <!-- ========================================= -->
+      <!-- MOBILE FOOTER (Accordions) - Visible only on mobile -->
+      <!-- ========================================= -->
+      <div class="flex flex-col gap-6 md:hidden">
+
+        <!-- Brand (Centered) -->
+        <div class="flex flex-col items-center text-center gap-4">
+          <a href="#top" class="block w-[140px]">
+            <img src="images/logo.webp" alt="Wish Group" class="w-full h-auto" />
+          </a>
+          <p class="text-sm leading-relaxed text-slate-500" data-i18n="footer.tagline">
+            Your One-Stop Financial Partner. <br>
+            All-in-one solution for growth and protection.
+          </p>
+        </div>
+
+        <!-- Accordion 1: Company -->
+        <div class="border-b border-slate-200">
+          <button
+            class="w-full py-4 flex justify-between items-center text-slate-900 font-bold text-lg accordion-toggle">
+            <span data-i18n="nav_culture">Company</span>
+            <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden pb-4">
+            <ul class="flex flex-col gap-4 text-sm font-medium items-start text-left">
+              <li><a href="#top" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="page_title">Home</a></li>
+              <li><a href="#about" class="hover:text-blue-600 transition-colors block py-2" data-i18n="nav_about">About
+                  Us</a></li>
+              <li><a href="#services" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="nav_services">Our
+                  Services</a></li>
+              <li><a href="#events" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="events.title">Life at Wish
+                  Group</a></li>
+
+              <li><a href="#testimonials" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="nav_testimonials">Testimonials</a></li>
+              <li><a href="#stories" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="nav_wish_for_good">Wish
+                  for Good</a></li>
+              <li><a href="privacy.html" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="nav_privacy">Privacy
+                  Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accordion 2: Contact Us (Join + Contact) -->
+        <div class="border-b border-slate-200">
+          <button
+            class="w-full py-4 flex justify-between items-center text-slate-900 font-bold text-lg accordion-toggle">
+            <span data-i18n="nav_contact">Contact Us</span>
+            <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden pb-4">
+            <ul class="flex flex-col gap-4 text-sm font-medium items-start text-left">
+              <li><a href="#join" class="hover:text-blue-600 transition-colors block py-2 footer-join-link"
+                  data-form-state="join" data-i18n="nav_join_us">Join
+                  Us</a></li>
+              <li><a href="contact.html" class="hover:text-blue-600 transition-colors block py-2"
+                  data-i18n="nav_contact">Contact
+                  Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accordion 3: Details (Address, Email, Phone, Map) -->
+        <div class="border-b border-slate-200">
+          <button
+            class="w-full py-4 flex justify-between items-center text-slate-900 font-bold text-lg accordion-toggle">
+            <span data-i18n="footer.details">Details</span>
+            <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden pb-4">
+            <ul class="flex flex-col gap-6 text-sm items-start text-left">
+              <!-- Address -->
+              <li class="flex gap-2 items-start py-1">
+                <img src="images/map.webp" class="w-5 h-5 opacity-70 grayscale">
+                <span data-i18n="footer.address" class="leading-relaxed">
+                  32A-1, Jalan Nautika B U20/B,<br />
+                  Pusat Komersial TSB,<br />
+                  47000 Shah Alam, Selangor
+                </span>
+              </li>
+              <!-- Phone -->
+              <li class="flex gap-2 items-center py-2">
+                <img src="images/whatsapp.webp" class="w-5 h-5 opacity-70 grayscale">
+                <a href="tel:+60123270392" class="hover:text-blue-600 transition-colors font-medium">+60 12-327 0392</a>
+              </li>
+              <!-- Email -->
+              <li class="flex gap-2 items-center py-2">
+                <img src="images/mail.webp" class="w-5 h-5 opacity-70 grayscale">
+                <a href="mailto:info@wishgroup.com"
+                  class="hover:text-blue-600 transition-colors font-medium">info@wishgroup.com</a>
+              </li>
+              <!-- Map -->
+              <li class="w-full h-[200px] rounded-lg overflow-hidden border border-slate-200 mt-2">
+                <iframe width="100%" height="100%" frameborder="0" style="border:0"
+                  src="https://maps.google.com/maps?q=Wish+Group+Resources,32A-1,Jalan+Nautika+B+U20/B,Pusat+Komersial+TSB,47000+Shah+Alam,Selangor&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  allowfullscreen>
+                </iframe>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Social Icons (Bottom) -->
+        <div class="flex justify-center gap-4 mt-6 mb-4">
+          <a href="https://www.facebook.com/WishGroupResources/" target="_blank" style="width: 50px; height: 50px;"
+            class="shrink-0 w-20 h-20 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+            <img src="images/facebook.webp" class="w-full h-full object-contain">
+          </a>
+          <a href="https://www.xiaohongshu.com/user/profile/635d5bd9000000001802343f" target="_blank"
+            style="width: 50px; height: 50px;"
+            class="shrink-0 w-20 h-20 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+            <img src="images/xhs_new.png" class="w-full h-full object-contain">
+          </a>
+          <a href="https://maps.app.goo.gl/1zybQ5witWNAeurf7" target="_blank" style="width: 50px; height: 50px;"
+            class="shrink-0 w-20 h-20 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+            <img src="images/map.webp" class="w-full h-full object-contain">
+          </a>
+          <a href="https://waze.com/ul/hw284r268t" target="_blank" style="width: 50px; height: 50px;"
+            class="shrink-0 w-20 h-20 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+            <img src="images/waze.webp" class="w-full h-full object-contain">
+          </a>
+        </div>
+      </div>
+
+      <!-- ========================================= -->
+      <!-- DESKTOP FOOTER (Grid) - Hidden on mobile -->
+      <!-- ========================================= -->
+      <div class="hidden md:grid md:grid-cols-2 lg:grid-cols-5 gap-10 mb-10">
+
+        <!-- Col 1: Brand -->
+        <div class="flex flex-col gap-6 md:items-start md:text-left">
+          <a href="#top" class="block w-[160px]">
+            <img src="images/logo.webp" alt="Wish Group" class="w-full h-auto" />
+          </a>
+          <p class="text-sm leading-relaxed text-slate-500" data-i18n="footer.tagline">
+            Your One-Stop Financial Partner. <br>
+            All-in-one solution for growth and protection.
+          </p>
+        </div>
+
+        <!-- Col 2: Company (All Links) -->
+        <div class="flex flex-col md:items-start md:text-left">
+          <h3 class="text-slate-900 font-bold mb-6 text-lg" data-i18n="nav_culture">Company</h3>
+          <ul class="flex flex-col gap-3 text-sm font-medium md:items-start">
+            <li><a href="#top" class="hover:text-blue-600 transition-colors" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" class="hover:text-blue-600 transition-colors" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#services" class="hover:text-blue-600 transition-colors" data-i18n="nav_services">Our
+                Services</a></li>
+            <li><a href="#events" class="hover:text-blue-600 transition-colors" data-i18n="events.title">Life at Wish
+                Group</a></li>
+
+            <li><a href="#testimonials" class="hover:text-blue-600 transition-colors"
+                data-i18n="nav_testimonials">Testimonials</a></li>
+            <li><a href="#stories" class="hover:text-blue-600 transition-colors" data-i18n="nav_wish_for_good">Wish for
+                Good</a></li>
+            <li><a href="#join" class="hover:text-blue-600 transition-colors footer-join-link" data-form-state="join"
+                data-i18n="nav_join_us">Join Us</a></li>
+            <li><a href="contact.html" class="hover:text-blue-600 transition-colors" data-i18n="nav_contact">Contact
+                Us</a></li>
+            <li><a href="privacy.html" class="hover:text-blue-600 transition-colors" data-i18n="nav_privacy">Privacy
+                Policy</a></li>
+          </ul>
+        </div>
+
+
+        <!-- Col 3: Get in touch -->
+        <div>
+          <h3 class="text-slate-900 font-bold mb-6 text-lg" data-i18n="nav_contact">Get in touch</h3>
+          <ul class="flex flex-col gap-5 text-sm">
+            <!-- Address -->
+            <li class="flex gap-3 items-start">
+              <img src="images/map.webp" class="w-5 h-5 opacity-70 grayscale mt-0.5">
+              <span data-i18n="footer.address" class="leading-relaxed">
+                32A-1, Jalan Nautika B U20/B,<br />
+                Pusat Komersial TSB,<br />
+                47000 Shah Alam, Selangor
+              </span>
+            </li>
+            <!-- Phone -->
+            <li class="flex gap-3 items-center">
+              <img src="images/whatsapp.webp" class="w-5 h-5 opacity-70 grayscale">
+              <a href="tel:+60123270392" class="hover:text-blue-600 transition-colors font-medium">+60 12-327 0392</a>
+            </li>
+            <!-- Email -->
+            <li class="flex gap-3 items-center">
+              <img src="images/mail.webp" class="w-5 h-5 opacity-70 grayscale">
+              <a href="mailto:info@wishgroup.com"
+                class="hover:text-blue-600 transition-colors font-medium">info@wishgroup.com</a>
+            </li>
+          </ul>
+
+          <!-- Social Icons -->
+          <div class="flex gap-3 mt-8">
+            <a href="https://www.facebook.com/WishGroupResources/" target="_blank"
+              class="w-10 h-10 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+              <img src="images/facebook.webp" class="w-full h-full object-contain">
+            </a>
+            <a href="https://www.xiaohongshu.com/user/profile/635d5bd9000000001802343f" target="_blank"
+              class="w-10 h-10 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+              <img src="images/xhs_new.png" class="w-full h-full object-contain">
+            </a>
+            <a href="https://maps.app.goo.gl/1zybQ5witWNAeurf7" target="_blank"
+              class="w-10 h-10 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+              <img src="images/map.webp" class="w-full h-full object-contain">
+            </a>
+            <a href="https://waze.com/ul/hw284r268t" target="_blank"
+              class="w-10 h-10 rounded-full bg-white shadow-sm border border-slate-200 flex items-center justify-center hover:bg-blue-50 transition-colors text-slate-600 overflow-hidden p-2">
+              <img src="images/waze.webp" class="w-full h-full object-contain">
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 4: Map (Spans 2 columns) -->
+        <div class="flex flex-col h-full lg:col-span-2">
+          <div class="rounded-xl overflow-hidden shadow-md border border-slate-200 h-[300px] w-full bg-gray-100">
+            <iframe width="100%" height="100%" frameborder="0" style="border:0"
+              src="https://maps.google.com/maps?q=Wish+Group+Resources,32A-1,Jalan+Nautika+B+U20/B,Pusat+Komersial+TSB,47000+Shah+Alam,Selangor&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Section: Copyright -->
+      <div
+        class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p data-i18n="footer.copyright">
+          &copy;2010-2026 Wish Group. All rights reserved.
+        </p>
+
+        <!-- Language Select -->
+        <div class="flex items-center gap-3 font-medium text-lg">
+          <a href="login.php" class="text-xs text-slate-400 hover:text-blue-600 transition-colors mr-4"
+            target="_blank">Admin Login</a>
+          <button onclick="window.switchLanguage('en')" class="hover:text-blue-600 transition-colors">English</button>
+          <span class="text-slate-300">|</span>
+          <button onclick="window.switchLanguage('zh')" class="hover:text-blue-600 transition-colors">中文</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Success Modal -->
+  <div id="successModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-[10000]">
+    <div
+      class="bg-white rounded-2xl p-8 max-w-sm w-[90%] flex flex-col items-center text-center shadow-2xl relative animate-scaleIn">
+
+      <!-- Close Button -->
+      <button id="closeSuccess"
+        class="absolute top-3 right-4 text-gray-400 hover:text-gray-600 text-2xl font-bold">&times;</button>
+
+      <!-- Green Tick Animation -->
+      <div class="success-checkmark">
+        <div class="check-icon">
+          <span class="icon-line line-tip"></span>
+          <span class="icon-line line-long"></span>
+        </div>
+      </div>
+
+      <h3 class="text-2xl font-bold text-gray-800 mt-4 mb-2">Submit Successful!</h3>
+      <p class="text-gray-600 text-sm">We have received your details and will get back to you shortly.</p>
+
+      <button id="successOkBtn"
+        class="mt-6 bg-[#0073e6] text-white px-8 py-2 rounded-full font-bold hover:bg-[#005bb5] transition-colors">
+        OK
+      </button>
+    </div>
+  </div>
+
+  <div id="contactGridWrapper" class="relative">
+    <!-- Success Modal -->
+    <div id="successModal"
+      class="fixed inset-0 bg-black/50 hidden items-center justify-center z-[99999] backdrop-blur-sm animate-fadeIn">
+      <div
+        class="bg-white rounded-2xl p-8 max-w-sm w-[90%] flex flex-col items-center text-center shadow-2xl relative animate-scaleIn">
+        <button id="closeSuccess"
+          class="absolute top-3 right-4 text-gray-400 hover:text-gray-600 text-2xl font-bold">&times;</button>
+        <div class="success-checkmark">
+          <div class="check-icon">
+            <span class="icon-line line-tip"></span>
+            <span class="icon-line line-long"></span>
+          </div>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-800 mt-4 mb-2">Submit Successful!</h3>
+        <p class="text-gray-600 text-sm">We have received your details and will get back to you shortly.</p>
+        <button id="successOkBtn"
+          class="mt-6 bg-[#0073e6] text-white px-8 py-2 rounded-full font-bold hover:bg-[#005bb5] transition-colors">
+          OK
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Action Menu (Mobile Collapsible, Desktop Always Visible) -->
+  <div id="floatingWrapper" style="view-transition-name: floating-menu;"
+    class="fixed bottom-6 right-4 md:bottom-8 md:right-8 z-[9900] flex flex-col items-end gap-3 pointer-events-none opacity-0 translate-y-10 transition-all duration-300">
+
+    <!-- Menu Items -->
+    <div id="floatingMenu"
+      class="flex flex-col items-end gap-3 transition-all duration-300 opacity-0 translate-y-4 scale-95 pointer-events-none md:opacity-100 md:translate-y-0 md:scale-100 md:pointer-events-auto">
+
+      <!-- Back to Top (Topmost) -->
+      <a href="#top" id="backToTop"
+        class="flex items-center justify-center w-12 h-12 bg-gray-800 text-white rounded-full shadow-lg hover:bg-gray-700 transition-all duration-300 group">
+        <i class="fas fa-arrow-up text-lg group-hover:-translate-y-1 transition-transform"></i>
+      </a>
+
+      <!-- Join Us -->
+      <a id="floatingJoinBtn" href="#join"
+        class="flex items-center gap-2 bg-gradient-to-r from-orange-500 to-red-500 text-white px-5 py-3 rounded-full shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+        <i class="fa-solid fa-user-plus text-xl group-hover:rotate-12 transition-transform"></i>
+        <span class="font-bold text-sm tracking-wide" data-i18n="nav_join_us">Join Us</span>
+      </a>
+
+      <!-- Contact Us (Can be hidden since we are on contact page, or kept for consistency. Keeping for now) -->
+      <a id="floatingConnectBtn" href="contact.html"
+        class="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-5 py-3 rounded-full shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+        <i class="fa-solid fa-comments text-xl group-hover:rotate-12 transition-transform"></i>
+        <span class="font-bold text-sm tracking-wide" data-i18n="nav_contact">Contact Us</span>
+      </a>
+
+    </div>
+
+    <!-- Mobile Toggle Button (Hidden on Desktop) -->
+    <button id="floatingToggle" onclick="window.toggleMobileMenu()"
+      class="md:hidden pointer-events-auto w-14 h-14 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full shadow-xl flex items-center justify-center text-white transition-all duration-300 hover:scale-110 active:scale-95 relative z-[10000]">
+      <i class="fa-solid fa-headset text-2xl transition-transform duration-300 pointer-events-none"
+        id="floatingToggleIcon"></i>
+    </button>
+
+  </div>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Wish Video Modal -->
+  <div id="wishVideoModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/80 backdrop-blur-sm transition-opacity duration-300"
+      onclick="window.closeWishVideo()"></div>
+    <div
+      class="relative w-full max-w-4xl bg-black rounded-3xl overflow-hidden shadow-2xl transform transition-all duration-300 scale-95 opacity-0 modal-content">
+      <button onclick="window.closeWishVideo()"
+        class="absolute top-4 right-4 z-50 bg-white/10 hover:bg-white/20 text-white w-10 h-10 rounded-full flex items-center justify-center backdrop-blur-md transition-colors">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="aspect-video w-full bg-black">
+        <video id="wishVideoPlayer" class="w-full h-full" controls playsinline>
+          <source src="" type="video/webm">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+<style>
+  /* Scroll down button animation */
+  @keyframes sdb05 {
+    0% {
+      transform: translateY(0) rotate(-45deg);
+      opacity: 0;
+    }
+
+    50% {
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateY(20px) rotate(-45deg);
+      opacity: 0;
+    }
+  }
+
+
+
+  /* Mobile responsive - hide nav on mobile by default */
+  @media (max-width: 768px) {
+    nav.mobile-hidden {
+      display: none;
+    }
+
+    nav.show {
+      display: flex !important;
+    }
+
+    .hamburger {
+      display: flex !important;
+    }
+  }
+
+  /* Desktop - show nav, hide hamburger */
+  @media (min-width: 769px) {
+    nav.mobile-hidden {
+      display: flex !important;
+    }
+
+    .hamburger {
+      display: none !important;
+    }
+  }
+
+
+
+  /* Manual Fallback for Dynamic Tailwind Classes (Fixes GitHub Pages issue) */
+  @media (min-width: 768px) {
+    .md\:col-span-4 {
+      grid-column: span 4 / span 4;
+    }
+
+    .md\:col-span-6 {
+      grid-column: span 6 / span 6;
+    }
+
+    .md\:col-span-8 {
+      grid-column: span 8 / span 8;
+    }
+
+    .md\:col-span-12 {
+      grid-column: span 12 / span 12;
+    }
+
+    .md\:row-span-2 {
+      grid-row: span 2 / span 2;
+    }
+  }
+
+  .cursor-default {
+    cursor: default;
+  }
+
+  .cursor-pointer {
+    cursor: pointer;
+  }
+
+  /* Custom Utilities for Slider */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .cursor-grab {
+    cursor: grab;
+  }
+
+  .cursor-grabbing {
+    cursor: grabbing;
+  }
+</style>
+
+<!-- Tailwind Safelist for Dynamic JS Classes (Ensure these are generated) -->
+<div
+  class="hidden md:col-span-8 md:row-span-2 md:col-span-4 md:col-span-12 md:col-span-6 cursor-default cursor-pointer">
+</div>
+
+<!-- Scripts -->
+
+<!-- Event Tabs Logic -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const tabs = document.querySelectorAll('.event-tab');
+
+    function setActiveTab(clickedTab) {
+      // Remove active class from all
+      tabs.forEach(tab => tab.classList.remove('active'));
+      // Add to clicked
+      clickedTab.classList.add('active');
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => setActiveTab(tab));
+    });
+
+    // Initialize first tab as active if none is active
+    if (tabs.length > 0 && !document.querySelector('.event-tab.active')) {
+      setActiveTab(tabs[0]);
+    }
+  });
+</script>
+</body>
+
+</html>
